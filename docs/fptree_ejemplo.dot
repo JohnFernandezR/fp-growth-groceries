@@ -1,0 +1,36 @@
+digraph FP {
+  rankdir=TB; nodesep=0.25; ranksep=0.35;
+  node [shape=ellipse, fontname="Helvetica", fontsize=11, style=filled, fillcolor="#d6e6fa", color="#257de0", penwidth=1.2];
+  edge [color="#666666", arrowsize=0.6];
+  n0 [label="null", fillcolor="white", color="#666666"];
+  n1 [label="a:8"];
+  n0 -> n1;
+  n2 [label="b:2"];
+  n0 -> n2;
+  n3 [label="c:2"];
+  n2 -> n3;
+  n4 [label="d:1"];
+  n3 -> n4;
+  n5 [label="e:1"];
+  n3 -> n5;
+  n6 [label="b:5"];
+  n1 -> n6;
+  n7 [label="c:1"];
+  n1 -> n7;
+  n8 [label="d:1"];
+  n1 -> n8;
+  n9 [label="e:1"];
+  n8 -> n9;
+  n10 [label="d:1"];
+  n7 -> n10;
+  n11 [label="e:1"];
+  n10 -> n11;
+  n12 [label="c:3"];
+  n6 -> n12;
+  n13 [label="d:1"];
+  n6 -> n13;
+  n14 [label="d:1"];
+  n12 -> n14;
+  n11 -> n9 [style=dashed, color="#ec4647", constraint=false, arrowsize=0.5];
+  n9 -> n5 [style=dashed, color="#ec4647", constraint=false, arrowsize=0.5];
+}
