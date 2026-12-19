@@ -1,0 +1,18 @@
+digraph flujo {
+  rankdir=LR; nodesep=0.22; ranksep=0.28;
+  node [shape=box, style="rounded,filled", fillcolor="#d6e6fa", color="#257de0",
+        fontname="Helvetica", fontsize=10, margin="0.10,0.06", penwidth=1.1];
+  edge [color="#666666", arrowsize=0.6];
+
+  T  [label="Transacciones\nminsup, minconf", fillcolor="white", color="#666666"];
+  P1 [label="Pasada 1\ncontar ítems;\ndescartar σ < minsup·N;\nordenar por σ decreciente"];
+  P2 [label="Pasada 2\nfiltrar + ordenar\ncada transacción;\ninsertar en el FP-tree"];
+  M  [label="Minería (recursiva)\npor ítem, de menor\na mayor σ: rutas de prefijo\n→ FP-tree condicional"];
+  F  [label="Itemsets frecuentes\ny σ(X)", fillcolor="white", color="#666666"];
+  R  [label="Generación de reglas\nX → Y−X con poda\npor confianza"];
+  S  [label="Reglas: soporte,\nconfianza, lift", fillcolor="white", color="#666666"];
+
+  T -> P1 -> P2 -> M;
+  M -> M [label=" recursión\n sobre sufijo", fontsize=8, fontname="Helvetica"];
+  M -> F -> R -> S;
+}
