@@ -1,0 +1,4 @@
+# Solo para la comparación externa en validate.py
+-r requirements.txt
+pandas>=2.0
+mlxtend>=0.23
