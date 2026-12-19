@@ -1,0 +1,18 @@
+{
+  "transacciones": 9835,
+  "items_distintos": 169,
+  "min_support": 0.01,
+  "min_count": 99,
+  "min_confidence": 0.3,
+  "items_frecuentes": 88,
+  "nodos_fp_tree": 19494,
+  "ocurrencias": 40055,
+  "arboles_condicionales": 72,
+  "itemsets_frecuentes": 333,
+  "itemsets_por_tamano": {
+    "1": 88,
+    "2": 213,
+    "3": 32
+  },
+  "reglas": 125
+}
